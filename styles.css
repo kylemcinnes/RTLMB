@@ -211,7 +211,7 @@ p {
 }
 
 .has-top-announcement + .hero,
-.closing-mass-announcement + .hero {
+.christmas-announcement + .hero {
     height: calc(100vh - 150px);
     min-height: 450px;
 }
@@ -1288,67 +1288,6 @@ p {
     margin-top: 0.5rem;
 }
 
-/* Virtual AGM Banner */
-.agm-banner {
-    padding: 2.75rem 0;
-    background: linear-gradient(135deg, rgba(155, 28, 49, 0.08), rgba(28, 44, 76, 0.06));
-    border-top: 3px solid var(--primary-red);
-    border-bottom: 1px solid var(--border-color);
-}
-
-.agm-banner-inner {
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto;
-}
-
-.agm-banner-badge {
-    display: inline-block;
-    background: var(--primary-red);
-    color: white;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 0.35rem 0.85rem;
-    border-radius: 4px;
-    margin-bottom: 1rem;
-}
-
-.agm-banner-title {
-    color: var(--navy-blue);
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
-}
-
-.agm-banner-datetime {
-    color: var(--primary-red);
-    font-size: 1.15rem;
-    font-weight: 600;
-    margin-bottom: 1rem;
-}
-
-.agm-banner-text {
-    color: var(--text-gray);
-    font-size: 1.1rem;
-    line-height: 1.7;
-    margin-bottom: 1.25rem;
-}
-
-.agm-banner-cta {
-    font-size: 1rem;
-    color: var(--navy-blue);
-    font-style: italic;
-    margin: 0;
-}
-
-.agm-banner-cta a {
-    color: var(--primary-red);
-    font-weight: 600;
-    font-style: normal;
-    text-decoration: underline;
-}
-
 /* Prominent Newsletter Section */
 .newsletter-prominent {
     padding: 80px 0;
@@ -1595,123 +1534,6 @@ p {
     background: linear-gradient(135deg, var(--primary-red), #b91c47);
 }
 
-/* Closing Mass Top Announcement */
-.closing-mass-announcement {
-    position: relative;
-    padding: 1.25rem 0;
-    background: linear-gradient(135deg, var(--primary-red), #b91c47);
-    color: white;
-    margin-top: 72px;
-    z-index: 100;
-}
-
-.christmas-announcement + .closing-mass-announcement {
-    margin-top: 0;
-}
-
-.closing-mass-announcement-inner {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem 2rem;
-    text-align: center;
-}
-
-.closing-mass-announcement-badge {
-    display: inline-block;
-    background: white;
-    color: var(--primary-red);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.3rem 0.7rem;
-    border-radius: 4px;
-    flex-shrink: 0;
-}
-
-.closing-mass-announcement-content {
-    flex: 1 1 auto;
-    min-width: 280px;
-}
-
-.closing-mass-announcement-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin: 0 0 0.25rem;
-    color: white;
-}
-
-.closing-mass-announcement-details {
-    font-size: 0.95rem;
-    margin: 0;
-    line-height: 1.5;
-    color: rgba(255, 255, 255, 0.95);
-}
-
-.closing-mass-announcement-details strong {
-    color: white;
-}
-
-.closing-mass-announcement-details a {
-    color: white;
-    text-decoration: underline;
-    font-weight: 600;
-}
-
-.closing-mass-announcement-details a:hover {
-    text-decoration: none;
-}
-
-.closing-mass-announcement-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.6rem 1.25rem;
-    background: white;
-    color: var(--primary-red);
-    font-weight: 600;
-    font-size: 0.9rem;
-    text-decoration: none;
-    border-radius: 6px;
-    transition: var(--transition);
-    flex-shrink: 0;
-}
-
-.closing-mass-announcement-cta:hover {
-    background: var(--off-white);
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-@media (max-width: 768px) {
-    .closing-mass-announcement {
-        padding: 1rem 0;
-        margin-top: 64px;
-    }
-
-    .closing-mass-announcement-inner {
-        flex-direction: column;
-        gap: 0.75rem;
-    }
-
-    .closing-mass-announcement-title {
-        font-size: 1.1rem;
-    }
-
-    .closing-mass-announcement-details {
-        font-size: 0.9rem;
-    }
-
-    .closing-mass-announcement-cta {
-        width: 100%;
-        justify-content: center;
-        max-width: 280px;
-    }
-}
-
 /* Key Events Tiles */
 .key-events {
     padding: 100px 0;
@@ -1872,14 +1694,6 @@ p {
     }
 
     .event-banner-text {
-        font-size: 1rem;
-    }
-
-    .agm-banner-title {
-        font-size: 1.6rem;
-    }
-
-    .agm-banner-datetime {
         font-size: 1rem;
     }
 
