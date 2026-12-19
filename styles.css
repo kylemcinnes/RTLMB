@@ -133,6 +133,10 @@ p {
     margin: 0;
 }
 
+.nav-logo a {
+    text-decoration: none;
+}
+
 .nav-links {
     display: flex;
     gap: 2rem;
@@ -1601,6 +1605,10 @@ p {
     z-index: 100;
 }
 
+.christmas-announcement + .closing-mass-announcement {
+    margin-top: 0;
+}
+
 .closing-mass-announcement-inner {
     display: flex;
     flex-wrap: wrap;
@@ -1936,4 +1944,211 @@ p {
     .newsletter-form {
         padding: 1.5rem;
     }
-} 
+}
+
+/* BEGIN TEMPORARY CHRISTMAS 2026: remove this block after Christmas */
+.christmas-announcement {
+    position: relative;
+    padding: 1.15rem 0;
+    background: linear-gradient(135deg, var(--navy-blue), #2a4270);
+    color: white;
+    margin-top: 72px;
+    z-index: 100;
+}
+
+.christmas-announcement-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem 1.25rem;
+    text-align: center;
+}
+
+.christmas-announcement-art {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.christmas-announcement-badge {
+    display: inline-block;
+    background: white;
+    color: var(--navy-blue);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.christmas-announcement-content {
+    flex: 1 1 auto;
+    min-width: 240px;
+}
+
+.christmas-announcement-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0 0 0.2rem;
+    color: white;
+}
+
+.christmas-announcement-details {
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.christmas-announcement-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.25rem;
+    background: white;
+    color: var(--navy-blue);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+.christmas-announcement-cta:hover {
+    background: var(--off-white);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.christmas-page-hero {
+    height: auto;
+    min-height: 42vh;
+    padding: 4.5rem 0 3.5rem;
+}
+
+.christmas-hero-art {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    object-fit: cover;
+    margin: 0 auto 1.25rem;
+    display: block;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.christmas-page-hero .hero-title {
+    font-size: 2.6rem;
+}
+
+.christmas-page-hero .hero-subtitle {
+    color: rgba(255, 255, 255, 0.95);
+    opacity: 1;
+}
+
+.christmas-page-content {
+    background: var(--off-white);
+}
+
+.christmas-message {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.christmas-message p {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: var(--text-gray);
+}
+
+.christmas-salutation {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem !important;
+    color: var(--navy-blue) !important;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.christmas-message strong {
+    color: var(--navy-blue);
+    font-weight: 700;
+}
+
+.christmas-closing {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy-blue) !important;
+    font-size: 1.2rem !important;
+}
+
+.christmas-message-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .christmas-announcement {
+        padding: 1rem 0 1.1rem;
+        margin-top: 80px;
+    }
+
+    .christmas-announcement-inner {
+        flex-direction: column;
+        gap: 0.55rem;
+    }
+
+    .christmas-announcement-art {
+        width: 48px;
+        height: 48px;
+    }
+
+    .christmas-announcement-title {
+        font-size: 1.1rem;
+    }
+
+    .christmas-announcement-details {
+        font-size: 0.9rem;
+    }
+
+    .christmas-announcement-cta {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .christmas-page-hero {
+        min-height: 0;
+        padding: 3.5rem 0 2.5rem;
+    }
+
+    .christmas-page-hero .hero-title {
+        font-size: 2rem;
+    }
+
+    .christmas-hero-art {
+        width: 96px;
+        height: 96px;
+    }
+
+    .christmas-message-actions {
+        flex-direction: column;
+    }
+
+    .christmas-message-actions .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .christmas-page-hero .hero-title {
+        font-size: 1.75rem;
+    }
+}
+/* END TEMPORARY CHRISTMAS 2026 */ 
